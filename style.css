@@ -1,0 +1,217 @@
+/* Estilos personalizados para Generador de Frases Motivadoras */
+
+:root {
+    --primary-color: #0d6efd;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --card-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    --card-hover-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding-bottom: 1rem;
+}
+
+.navbar {
+    box-shadow: 0 2px 10px rgb(22, 8, 61);
+}
+
+/* Título principal - Engrosado y agrandado */
+.titulo-principal {
+    font-size: 3.2rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #333;
+    text-align: center;
+    background: linear-gradient(45deg, #007bff, #7209b7);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Título secundario - Engrosado y agrandado */
+.titulo-secundario {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #444;
+    font-style: italic;
+    opacity: 0.85;
+    margin-bottom: 1.6rem;
+    text-align: center;
+}
+
+.container {
+    background-color: rgba(238, 141, 205, 0.95);
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 10px 30px rgb(3, 7, 245);
+}
+
+/* Tarjetas de frases */
+.frase-card {
+    background: rgb(97, 212, 216);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 4px solid var(--primary-color);
+}
+
+.frase-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--card-hover-shadow);
+}
+
+.frase-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #080000;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.frase-author {
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.frase-category {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background-color: #e987f1;
+    color: var(--primary-color);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.frase-date {
+    font-size: 0.80rem;
+    color: #f34b9f;
+}
+
+.frase-actions {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #de42fd;
+}
+
+.btn-action {
+    margin-right: 0.5rem;
+}
+
+/* Modal personalizado */
+.modal-content {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(255, 5, 5, 0.3);
+}
+
+.modal-header {
+    border-bottom: 2px solid #9409be;
+    border-radius: 10px 10px 0 0;
+}
+
+.modal-footer {
+    border-top: 2px solid #ad48b1;
+    border-radius: 0 0 10px 10px;
+}
+
+/* Formularios */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.form-label {
+    font-weight: 700;
+    color: #085db3;
+}
+
+/* Alertas */
+.alert {
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 2px 10px rgb(240, 9, 9);
+}
+
+/* Botones */
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(132, 173, 131, 0.966);
+}
+
+/* Spinner de carga */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Mensaje cuando no hay frases */
+.no-frases {
+    text-align: center;
+    padding: 3rem;
+    color: #176eb9;
+}
+
+.no-frases i {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+        border-radius: 10px;
+    }
+    
+    .frase-card {
+        padding: 1rem;
+    }
+    
+    .frase-text {
+        font-size: 1rem;
+    }
+    
+    .display-4 {
+        font-size: 2rem;
+    }
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.frase-card {
+    animation: fadeIn 0.5s ease;
+}
+
+/* Contador de caracteres */
+.form-text {
+    text-align: right;
+    font-size: 0.85rem;
+}
+

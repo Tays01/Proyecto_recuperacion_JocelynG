@@ -1,0 +1,27 @@
+# Configuración para Generador de Frases Motivadoras
+
+# Habilitar reescritura de URL
+RewriteEngine On
+
+# Prevenir acceso directo a archivos de configuración
+<FilesMatch "^(config|\.env)">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Configuración de PHP
+php_flag display_errors Off
+php_flag log_errors On
+
+# Configuración de charset
+AddDefaultCharset UTF-8
+
+# Prevenir listado de directorios
+Options -Indexes
+
+# Proteger archivos sensibles
+<FilesMatch "\.(sql|md|log)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
